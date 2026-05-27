@@ -1,0 +1,9 @@
+# GitMind-CLI 依赖文件
+# 纯Python标准库实现，无需额外依赖
+# Pure Python standard library implementation, no external dependencies required
+
+# 可选依赖（用于开发测试）
+# Optional dependencies for development/testing
+# pytest>=7.0.0
+# black>=22.0.0
+# flake8>=4.0.0
